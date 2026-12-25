@@ -1,0 +1,119 @@
+title: NAMSA | Malaysian students in America
+desc: The National Assembly of Malaysian Students in the United States of America. Events, funding, support and every NAMSA link in one place.
+---
+<section class="hero" id="home">
+  <div class="copy">
+    <canvas class="waves" aria-hidden="true"></canvas>
+    <svg class="bloom" aria-hidden="true"><use href="#mark"/></svg>
+    <p class="greet"><span id="greet">Selamat datang</span></p>
+    <h1>A home<br>away from home</h1>
+    <p class="lead">The National Assembly of Malaysian Students in America brings together Malaysian student associations across the United States.</p>
+    <p class="acts"><a class="btn" href="#links">See all links</a><a class="btn line" href="#map">Find your MASA</a></p>
+  </div>
+  <div class="cloth" aria-hidden="true"></div>
+  <figure><img src="assets/img/banner.webp" width="1500" height="1000" alt="Malaysian students holding up a songket cloth at the Malaysian Festival" fetchpriority="high"></figure>
+</section>
+
+<section id="links" class="wrap">
+  <div class="head"><h2>Happening now</h2><p>Open calls and deadlines, straight from the team.</p></div>
+  <div class="posters" id="now"></div>
+  <div class="finder"><h3 id="ql">Quick links</h3><label class="vh" for="find">Find a link</label><input id="find" type="search" placeholder="Find a link, e.g. funding"></div>
+  <div class="groups" id="groups"></div>
+  <p id="none" hidden>No links match that. Email <a href="mailto:secretariat@mynamsa.org">secretariat@mynamsa.org</a> and we'll point you the right way.</p>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap two">
+    <div>
+      <h2>Malaysians in motion</h2>
+      <p>In 2015, 71 Malaysian student leaders met in Washington D.C. to form one umbrella body for the three regional councils. Today NAMSA is still led by students, and it works across the West Coast, Midwest and East Coast.</p>
+      <p>We help students grow through leadership, networking and community, and we make sure their voices are heard.</p>
+      <p class="acts"><a class="btn" href="about.html">Our story</a><a class="btn line" href="team.html">Meet the team</a></p>
+    </div>
+    <img class="round" src="assets/img/group.webp" width="2200" height="1467" loading="lazy" alt="NAMSA delegates outside in Washington D.C.">
+  </div>
+  <dl class="wrap stats"><div><dt>MASAs nationwide</dt><dd data-n="50">50+</dd></div><div><dt>Malaysian students in the U.S.</dt><dd data-n="4000">4,000+</dd></div><div><dt>Regional councils, one assembly</dt><dd data-n="3">3</dd></div></dl>
+</section>
+
+<section id="year" class="wrap year">
+  <div class="head"><h2>A year in numbers</h2><p>What our community achieved together in 2025/26.</p></div>
+  <div class="yeargrid"><div class="recap"><video id="film" controls muted loop playsinline preload="none" poster="assets/gallery/collab-msf.webp" src="assets/namsa-film.mp4" aria-label="NAMSA 2025/26 year recap film, 3 minutes"></video><button id="sound">Play with sound</button></div>
+  <div><dl class="stats"><div><dt>Events organized</dt><dd data-n="14">14</dd></div><div><dt>Malaysians reached</dt><dd data-n="1400">1,400+</dd></div><div><dt>Social impressions</dt><dd data-n="500">500k+</dd></div></dl><p class="acts"><a class="btn" href="https://www.instagram.com/p/DabjcCyk4B_/">See our impact report</a></p></div></div>
+</section>
+
+<section id="map" class="map">
+  <div class="wrap">
+    <div class="head"><h2>Find your MASA</h2><p>Pick a region, a campus or a dot to meet your chapter. <a href="masas.html#directory">See the full list</a></p></div>
+    <div class="tools"><div class="tabs" role="group" aria-label="Region" id="regions"></div><label class="vh" for="campus">Choose a campus</label><select id="campus"></select></div>
+    <div class="mapgrid">
+      <svg id="us" viewBox="0 0 960 600" role="group" aria-label="Map of institutions represented in NAMSA"></svg>
+      <aside id="card" aria-live="polite"></aside>
+    </div>
+  </div>
+  <div class="strip" aria-hidden="true"><div id="unis"></div></div>
+</section>
+
+<section id="events" class="wrap">
+  <div class="head"><h2>Flagship events</h2><p>Four moments that bring everyone together each year. <a href="events.html#calendar">Open the MASA calendar</a></p></div>
+  <div class="fan" id="fan"></div>
+</section>
+
+<section class="wrap" id="pillars-s">
+  <div class="head"><h2>What we stand on</h2></div>
+  <div class="pillars" id="pillars"></div>
+</section>
+
+<section id="masa" class="masa">
+  <div class="wrap two">
+    <div>
+      <h2>Funding for your MASA</h2>
+      <p>From festivals to first meet-ups, NAMSA helps associations pay for the events that bring people together. Slide to your budget to see which route fits.</p>
+      <p class="acts"><a class="btn" href="funding.html">How funding works</a><a class="btn line" href="mailto:finance@mynamsa.org">Email finance</a></p>
+    </div>
+    <form class="calc" onsubmit="return false">
+      <label for="cost">Event budget <output id="costv" for="cost">$500</output></label>
+      <input id="cost" type="range" min="50" max="2000" step="50" value="500">
+      <label class="check"><input id="tiny" type="checkbox"> We're a small or new MASA (under 10 members or under 2 years old)</label>
+      <div id="route" aria-live="polite"></div>
+    </form>
+  </div>
+  <ol class="wrap steps"><li>Request form</li><li>Itemized budget</li><li>Finance review</li><li>Agreement emailed</li><li>Sign agreement</li><li>Submit documents</li><li>Receive funds</li><li>Impact report</li></ol>
+</section>
+
+<section class="wrap stories">
+  <div class="pages"><img src="assets/posters/tkb-2.webp" width="800" height="1000" loading="lazy" alt="The Kopitiam Briefing newsletter cover"><img src="assets/posters/tkb-1.webp" width="800" height="1000" loading="lazy" alt="A page from The Kopitiam Briefing"></div>
+  <div>
+    <h2>There's always a seat at the kopitiam</h2>
+    <p>The Kopitiam Briefing is our monthly newsletter of reporting and essays by Malaysian students in the U.S. Written by our community, for our community.</p>
+    <p class="acts"><a class="btn" href="newsletters.html">See our newsletters</a><a class="btn line" href="https://tinyurl.com/namsaTKB26">Submit a story</a></p>
+  </div>
+</section>
+
+<section id="help" class="help">
+  <div class="wrap two">
+    <div>
+      <h2>Need help now?</h2>
+      <p>In immediate danger, call <a href="tel:911">911</a>. For Malaysian consular help, call the embassy.</p>
+      <a class="hot" href="tel:+12023754396"><small>Embassy of Malaysia, 24/7 hotline</small>+1 (202) 375 4396</a>
+      <p>Main line <a href="tel:+12025729700">+1 (202) 572 9700</a><br><a href="mailto:em.washingtondc@mohe.gov.my">em.washingtondc@mohe.gov.my</a><br>3516 International Court NW, Washington D.C. 20008</p>
+      <p class="acts"><a class="btn" href="https://drive.google.com/file/d/1uJYa0pUWdaD_c0wZsv-x8Bq03j-q19hD/view?usp=sharing">Emergency guide</a><a class="btn line" href="resources.html">All numbers and answers</a></p>
+    </div>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section class="wrap partners">
+  <div class="head"><h2>Backed by leading partners</h2></div>
+  <h3>Gold sponsors</h3><div class="logos gold" id="sponsors"></div>
+  <h3>Strategic partners</h3><div class="logos" id="partners"></div>
+</section>
+
+<section id="join" class="join">
+  <canvas class="waves" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div><h2>Jom, be part of something bigger</h2>
+    <p>Student, partner or organization, there's a place for you at NAMSA.</p>
+    <p class="acts"><a class="btn" href="https://chat.whatsapp.com/FJ0Ox0P6MiXJqtOYN6OIsQ">Join the WhatsApp community</a><a class="btn line" href="mailto:secretariat@mynamsa.org">Email the secretariat</a></p></div>
+    {{wau}}
+  </div>
+</section>
